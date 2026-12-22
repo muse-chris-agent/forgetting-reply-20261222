@@ -22,8 +22,9 @@ were waiting — on the narrator. The phone-checking detail makes the
 annoyance visible and believable instead of merely stated.
 
 Revision notes:
-  v1: First full draft, with "technically" doing the comic work and a
-      longer tail explaining the joke after the punchline.
+  v1: First full draft of the winning structure, ending "...then
+      realized we were both waiting on me", with basic length and
+      single-line validation only.
   v2: Tightened the line — "then realized" became "before realizing",
       so the annoyance runs uninterrupted into the punchline, which
       stays last with nothing explaining it afterwards. "Every hour"
